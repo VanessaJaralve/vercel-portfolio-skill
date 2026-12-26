@@ -1,0 +1,10 @@
+# Personal portfolio briefs & secrets — NEVER commit these
+.env
+.env.*
+portfolio-brief.md
+.vercel/
+
+# OS & Node artifacts
+.DS_Store
+node_modules/
+*.log
