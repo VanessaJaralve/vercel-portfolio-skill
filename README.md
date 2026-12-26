@@ -46,6 +46,17 @@ Works with any `SKILL.md`-compatible AI coding agent:
 | **Cursor / Windsurf** | Vercel MCP or `vercel --prod` CLI | Playwright / Chrome MCP (or manual) |
 | **OpenAI Codex CLI** | Vercel MCP or `vercel --prod` CLI | Playwright / Chrome MCP (or manual) |
 | **Gemini CLI** | Vercel MCP or `vercel --prod` CLI | Playwright / Chrome MCP (or manual) |
+| **ChatGPT / Claude.ai / Gemini Web** | Generates all files (upload to Vercel via GitHub or CLI) | Manual preview in browser |
+
+---
+
+## Using with Web Chat AIs (ChatGPT, Claude.ai, Gemini Web)
+
+Don't use a coding agent yet? You can still use this skill in any web-based AI chat:
+1. Download or copy [SKILL.md](./SKILL.md) and fill out [templates/portfolio-brief.example.md](./templates/portfolio-brief.example.md).
+2. Upload both files (plus your resume PDF) into a **ChatGPT Project**, **Claude Project**, or **Gemini Gem**, and ask it to generate the static portfolio files (`index.html`, `resume.html`, `styles.css`, `script.js`, `favicon.svg`, and `vercel.json`).
+3. Save the files into a folder and deploy to Vercel by connecting a GitHub repo at [vercel.com/new](https://vercel.com/new) or running `vercel --prod`.
+4. Check [references/vercel-deployment-checklist.md](./references/vercel-deployment-checklist.md) to make sure production is publicly accessible without a Vercel login wall.
 
 ---
 
